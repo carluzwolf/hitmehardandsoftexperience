@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Álbum — HIT ME HARD AND SOFT: Experience</title>
+<meta name="description" content="Conheça as 10 faixas do álbum HIT ME HARD AND SOFT de Billie Eilish.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bubble-field" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">Billie Global <span>BR</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="album.html">Álbum</a></li>
+        <li><a href="quiz.html">Quiz Diário</a></li>
+        <li><a href="charts.html">Charts</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section style="padding-top:60px; padding-bottom:20px;">
+    <div class="wrap">
+      <p class="eyebrow">Billie Eilish · 17 de maio de 2024</p>
+      <h1 style="font-family:var(--font-display); font-size:clamp(2rem,5vw,3.2rem); margin:0 0 12px;">HIT ME HARD AND SOFT</h1>
+      <p class="hero-sub" style="margin-left:0;">Terceiro álbum de estúdio de Billie Eilish, produzido inteiramente ao lado de FINNEAS. Dez faixas concebidas para serem ouvidas como uma experiência única, do início ao fim.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="section-head" style="text-align:left; margin:0 0 28px;">
+        <h2>Faixas</h2>
+        <p>Toque em uma faixa para ver mais contexto sobre ela.</p>
+      </div>
+      <div class="track-list" id="track-list"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    Billie Global BR — comunidade brasileira de fãs de Billie Eilish. Projeto de fãs, sem fins lucrativos.
+  </div>
+</footer>
+
+<script src="data/album-data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  function montarFaixas() {
+    const lista = document.getElementById('track-list');
+    TRACKS.forEach(faixa => {
+      const item = document.createElement('button');
+      item.className = 'track';
+      item.setAttribute('type', 'button');
+      item.setAttribute('aria-expanded', 'false');
+      item.innerHTML = `
+        <span class="track-num">${String(faixa.num).padStart(2, '0')}</span>
+        <span class="track-name">${faixa.name}</span>
+        <span class="track-duration">${faixa.duration}</span>
+        <span class="track-detail">${faixa.theme}</span>
+      `;
+      item.addEventListener('click', () => {
+        const aberto = item.classList.toggle('expanded');
+        item.setAttribute('aria-expanded', String(aberto));
+      });
+      lista.appendChild(item);
+    });
+  }
+  document.addEventListener('DOMContentLoaded', montarFaixas);
+</script>
+</body>
+</html>

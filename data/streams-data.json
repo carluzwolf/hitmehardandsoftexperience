@@ -1,0 +1,22 @@
+{
+  "_comentario": "Dados de EXEMPLO/placeholder. Substitua manualmente ou automatize via API (Spotify, Chartmetric etc.) quando a integração de IA estiver pronta em js/ai-config.js.",
+  "atualizadoEm": "2026-07-24",
+  "totalStreamsAlbum": "0",
+  "faixas": [
+    { "nome": "BIRDS OF A FEATHER", "streamsMilhoes": 0 },
+    { "nome": "LUNCH", "streamsMilhoes": 0 },
+    { "nome": "CHIHIRO", "streamsMilhoes": 0 },
+    { "nome": "WILDFLOWER", "streamsMilhoes": 0 },
+    { "nome": "SKINNY", "streamsMilhoes": 0 },
+    { "nome": "THE GREATEST", "streamsMilhoes": 0 },
+    { "nome": "L'AMOUR DE MA VIE", "streamsMilhoes": 0 },
+    { "nome": "THE DINER", "streamsMilhoes": 0 },
+    { "nome": "BITTERSUITE", "streamsMilhoes": 0 },
+    { "nome": "BLUE", "streamsMilhoes": 0 }
+  ],
+  "posicoesCharts": [
+    { "parada": "Billboard 200 (álbum)", "posicao": "—" },
+    { "parada": "Billboard Hot 100 (BIRDS OF A FEATHER)", "posicao": "—" },
+    { "parada": "Spotify Brasil (álbum)", "posicao": "—" }
+  ]
+}

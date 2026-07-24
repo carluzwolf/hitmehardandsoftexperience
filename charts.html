@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charts — HIT ME HARD AND SOFT: Experience</title>
+<meta name="description" content="Streams e posições em paradas do álbum HIT ME HARD AND SOFT de Billie Eilish.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bubble-field" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">Billie Global <span>BR</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="album.html">Álbum</a></li>
+        <li><a href="quiz.html">Quiz Diário</a></li>
+        <li><a href="charts.html">Charts</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section style="padding-top:60px;">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Desempenho do álbum</p>
+        <h2>Charts &amp; Streams</h2>
+        <p>Acompanhe os números de HIT ME HARD AND SOFT nas plataformas e paradas.</p>
+      </div>
+
+      <div class="card" style="margin-bottom:40px;">
+        <h3 style="margin-top:0; font-family:var(--font-display); font-weight:500;">Streams por faixa</h3>
+        <div class="bar-chart" id="bar-chart"><p>Carregando...</p></div>
+      </div>
+
+      <div class="grid grid-3" id="charts-posicoes"></div>
+
+      <p class="data-note" id="atualizado-em"></p>
+      <p class="data-note">Estes dados são de exemplo (placeholder) até que a integração automática de atualização seja configurada.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    Billie Global BR — comunidade brasileira de fãs de Billie Eilish. Projeto de fãs, sem fins lucrativos.
+  </div>
+</footer>
+
+<script src="js/ai-config.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

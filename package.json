@@ -1,0 +1,15 @@
+{
+  "name": "hit-me-hard-and-soft-experience",
+  "version": "1.0.0",
+  "description": "HIT ME HARD AND SOFT: Experience — site da comunidade Billie Global BR",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

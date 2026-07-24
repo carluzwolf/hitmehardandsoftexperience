@@ -1,0 +1,30 @@
+{
+  "_comentario": "Banco de perguntas de exemplo. Quando a geração automática por IA estiver configurada (ver js/ai-config.js), esse arquivo pode passar a ser gerado/atualizado automaticamente todo dia.",
+  "perguntas": [
+    {
+      "pergunta": "Quem produziu o álbum HIT ME HARD AND SOFT ao lado de Billie Eilish?",
+      "opcoes": ["FINNEAS", "Justin Bieber", "Rick Rubin", "Jack Antonoff"],
+      "correta": 0
+    },
+    {
+      "pergunta": "Em que ano foi lançado HIT ME HARD AND SOFT?",
+      "opcoes": ["2021", "2022", "2023", "2024"],
+      "correta": 3
+    },
+    {
+      "pergunta": "Qual faixa do álbum tem o nome inspirado em um filme de animação japonês?",
+      "opcoes": ["BLUE", "CHIHIRO", "LUNCH", "WILDFLOWER"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Quantas faixas tem o álbum HIT ME HARD AND SOFT?",
+      "opcoes": ["8", "9", "10", "12"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Qual é a faixa de encerramento do álbum?",
+      "opcoes": ["THE GREATEST", "BITTERSUITE", "BLUE", "BIRDS OF A FEATHER"],
+      "correta": 2
+    }
+  ]
+}
